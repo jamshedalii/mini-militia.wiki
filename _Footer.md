@@ -1,0 +1,5 @@
+Faber was a first local investor in the first wave of Portugal’s most promising startups, such as Seedrs  (co-founded by Carlos Silva, one of Faber’s partners), which recently announced its merger with CrowdCube); Unbabel; Codacy and Hole19, among others.
+
+Faber’s main focus is deep-tech and data science startups and as such it’s assembled around 20 experts, researchers, data scientists, CTOs, founders, and AI and machine learning professors as part of its investment strategy.# <a href="https://modapkclub.com/mini-militia-god-mod-apk/"> nice for younger</a>
+
+In particular, it’s created the new role of Professor-in-Residence, the first of whom is renowned professor Mário Figueiredo from Lisbon’s leading tech university Instituto Superior Técnico. His interests include signal processing, machine learning, AI, and optimization, being a highly cited researcher in these fields.
